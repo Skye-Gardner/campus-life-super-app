@@ -25,6 +25,24 @@
             </div>
         </div>
     </div>
+   <div class="info">
+        <p>Live time: <time id="live-clock"></time> | <span id="current-date"></span></p>
+        <script>
+        function updateClock() {
+            const now = new Date();
+            const clockElement = document.getElementById("live-clock");
+            clockElement.textContent = now.toLocaleTimeString();
+            clockElement.setAttribute("datetime", now.toISOString());
+            }
+            updateClock();
+            setInterval(updateClock, 1000); // Update every second
+        </script>
+         <script>
+            const today = new Date();
+            document.getElementById("current-date").textContent = today.toLocaleDateString();
+        </script>
+
+    </div>
 
 
      <script src = "./js/script.js"></script>
