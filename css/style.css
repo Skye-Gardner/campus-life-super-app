@@ -112,3 +112,19 @@ body {
     font-size: 18px;   
     margin: 50px
 }
+
+.event-list {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 20px;
+}
+
+.event {
+    background-color: #6b007c;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-size: 18px;   
+    margin: 50px
+}
