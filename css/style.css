@@ -1,0 +1,35 @@
+body {
+    background-color: #000000;
+    text-align: center;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+.Navbar {
+    background-color: #3c3c3c;
+    padding: 30px;
+    display: flex;
+}
+
+.brand {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left;
+    
+}
+
+.link {
+    color: #ffffff;
+    font-size: 20px;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px;
+    background-color: #2b2b2b;
+}
