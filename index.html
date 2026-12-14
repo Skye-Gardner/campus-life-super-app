@@ -19,13 +19,45 @@
     <div class="container">
         <div class="row">
             <div class="col-md-12 text-center">
-                <h1>Welcome to My Website</h1>
-                <p>This is a simple HTML template with Bootstrap.</p>
+                <h1>Welcome to Campus Life</h1>
+                <p></p>
             </div>
         </div>
     </div>
+    <div class="info">
+        <p>Live time: <time id="live-clock"></time> | <span id="current-date"></span></p>
+        <script>
+        function updateClock() {
+            const now = new Date();
+            const clockElement = document.getElementById("live-clock");
+            clockElement.textContent = now.toLocaleTimeString();
+            clockElement.setAttribute("datetime", now.toISOString());
+            }
+            updateClock();
+            setInterval(updateClock, 1000); // Update every second
+        </script>
+         <script>
+            const today = new Date();
+            document.getElementById("current-date").textContent = today.toLocaleDateString();
+        </script>
+
+    </div>
 
     <div class="main">
+        <section class="announcements">
+            <h4>Announcements</h4>
+             <p>Check the announcement page</p>
+             <a class="link" href = "announcements.html">Click here Announcements</a>
+        </section>
+        <section class="weather">
+            <h2>Current Weather</h2>
+            <p>Check out the upcoming events on campus and mark your calendars!</p>
+        </section>
+        <section class="events">
+            <h2>Upcoming Events</h2>
+            <p>Check our upcoming events at the events page</p>
+            <a class="link" href = "events.html">Click here Events page</a>
+        </section>
 
     </div>
 
