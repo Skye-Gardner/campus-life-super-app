@@ -94,3 +94,21 @@ body {
     margin-left: 10px;
     font-size: 20px;
 }
+
+
+.announce{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.announcement {
+    
+    background-color: #6b007c;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-size: 18px;   
+    margin: 50px
+}
